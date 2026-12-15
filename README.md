@@ -16,17 +16,17 @@
 
 <br/>
 
-## 🧠 About
+## About
 
 I'm a B.Tech Computer Science student specializing in Cybersecurity at Mohan Babu University. Most of my time right now goes into Java and Data Structures & Algorithms getting the fundamentals solid before branching out further. I'd rather turn what I learn into small, real projects than let it stay theoretical, which is what CampusConnect and WeDonate below are about.
 
-## 🎯 Currently
+## Currently focused on 
 
 - Strengthening Java fundamentals and object-oriented design
 - Working through Data Structures & Algorithms, one problem at a time
 - Getting my first few projects ready to actually ship
 
-## 🛠️ Tech Stack
+## Tech
 
 **Languages** — Java is primary; Python and C++ are foundational.
 
@@ -51,7 +51,7 @@ I'm a B.Tech Computer Science student specializing in Cybersecurity at Mohan Bab
 ![VS Code](https://img.shields.io/badge/VS%20Code-007ACC?style=for-the-badge)
 ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
 
-## 📊 GitHub Activity
+## GitHub Activity
 
 <div align="center">
 
@@ -64,7 +64,7 @@ I'm a B.Tech Computer Science student specializing in Cybersecurity at Mohan Bab
 
 </div>
 
-## 🚀 Planned Projects
+##  Planned Projects
 
 | Project | About |
 |---|---|
